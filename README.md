@@ -108,3 +108,7 @@ bash size_baseline/map_queue.sh     # choose mappings by enumeration and by nois
 The random circuits were drawn once by `draw_archs.py`, before any was trained.
 Results carry the suffixes `r2_default`, `r2_enum` and `r2_l3`; where both
 methods chose the same mapping, only `r2_enum` is stored.
+
+The hand-built circuits of the depth study (6, 48, 96, 144 and 192 parameters)
+are the `runs/*manual*` directories `min`, `depth2`, `depth4`, `depth6` and
+`largest`.
