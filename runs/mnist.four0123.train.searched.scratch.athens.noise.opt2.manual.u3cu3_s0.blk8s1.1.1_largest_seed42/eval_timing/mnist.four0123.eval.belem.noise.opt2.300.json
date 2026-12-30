@@ -1,0 +1,1 @@
+{"step": "evaluation", "status": "completed", "start_time": "2026-08-08T21:06:07.200989", "end_time": "2026-08-08T21:06:54.737532", "elapsed_seconds": 47.536534892977215, "config": "examples/configs/mnist/four0123/eval/belem/noise/opt2/300.yml", "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.manual.u3cu3_s0.blk8s1.1.1_largest_seed42/"}

@@ -1,0 +1,1241 @@
+{
+ "run_dir": "runs/mnist.four0123.train.searched.scratch.belem.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search101",
+ "ckpt": "checkpoints/max-acc-valid.pt",
+ "backend": "FakeBelemV2",
+ "arch": [
+  4,
+  3,
+  3,
+  3,
+  1,
+  3,
+  1,
+  4,
+  1,
+  2,
+  2,
+  1,
+  4,
+  1,
+  3,
+  3,
+  2
+ ],
+ "arch_source": "checkpoints/max-acc-valid.pt['solution']['arch']",
+ "checkpoint_layout": [
+  2,
+  1,
+  3,
+  4
+ ],
+ "n_layouts": 120,
+ "selected_layout": [
+  4,
+  3,
+  1,
+  2
+ ],
+ "selected_success_rate": 0.4917019229398905,
+ "ranked": [
+  {
+   "layout": [
+    4,
+    3,
+    1,
+    2
+   ],
+   "success_rate": 0.4917019229398905,
+   "depth": 62
+  },
+  {
+   "layout": [
+    2,
+    1,
+    3,
+    4
+   ],
+   "success_rate": 0.49157556952026155,
+   "depth": 62
+  },
+  {
+   "layout": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "success_rate": 0.4755612338429745,
+   "depth": 63
+  },
+  {
+   "layout": [
+    3,
+    4,
+    1,
+    2
+   ],
+   "success_rate": 0.4736152217426816,
+   "depth": 63
+  },
+  {
+   "layout": [
+    4,
+    3,
+    1,
+    0
+   ],
+   "success_rate": 0.4612506096845337,
+   "depth": 62
+  },
+  {
+   "layout": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "success_rate": 0.4558825283080672,
+   "depth": 62
+  },
+  {
+   "layout": [
+    3,
+    4,
+    1,
+    0
+   ],
+   "success_rate": 0.4442840257336014,
+   "depth": 63
+  },
+  {
+   "layout": [
+    4,
+    3,
+    2,
+    1
+   ],
+   "success_rate": 0.43560524490819363,
+   "depth": 64
+  },
+  {
+   "layout": [
+    4,
+    1,
+    3,
+    2
+   ],
+   "success_rate": 0.43494398718841354,
+   "depth": 72
+  },
+  {
+   "layout": [
+    1,
+    0,
+    3,
+    4
+   ],
+   "success_rate": 0.43330599173234996,
+   "depth": 63
+  },
+  {
+   "layout": [
+    2,
+    3,
+    1,
+    4
+   ],
+   "success_rate": 0.4318344866637705,
+   "depth": 72
+  },
+  {
+   "layout": [
+    2,
+    1,
+    4,
+    3
+   ],
+   "success_rate": 0.4278156753200653,
+   "depth": 64
+  },
+  {
+   "layout": [
+    3,
+    4,
+    2,
+    1
+   ],
+   "success_rate": 0.41958199680396646,
+   "depth": 65
+  },
+  {
+   "layout": [
+    1,
+    4,
+    3,
+    2
+   ],
+   "success_rate": 0.41894506270431925,
+   "depth": 72
+  },
+  {
+   "layout": [
+    3,
+    2,
+    1,
+    4
+   ],
+   "success_rate": 0.4177663700704024,
+   "depth": 72
+  },
+  {
+   "layout": [
+    1,
+    3,
+    2,
+    4
+   ],
+   "success_rate": 0.4175799336790576,
+   "depth": 71
+  },
+  {
+   "layout": [
+    3,
+    1,
+    4,
+    2
+   ],
+   "success_rate": 0.4153314625806546,
+   "depth": 71
+  },
+  {
+   "layout": [
+    1,
+    2,
+    4,
+    3
+   ],
+   "success_rate": 0.413878481819446,
+   "depth": 65
+  },
+  {
+   "layout": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "success_rate": 0.41325841475699293,
+   "depth": 74
+  },
+  {
+   "layout": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "success_rate": 0.41246177740702633,
+   "depth": 74
+  },
+  {
+   "layout": [
+    4,
+    1,
+    3,
+    0
+   ],
+   "success_rate": 0.40800771750043135,
+   "depth": 72
+  },
+  {
+   "layout": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "success_rate": 0.4077026724886269,
+   "depth": 75
+  },
+  {
+   "layout": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "success_rate": 0.4071859155328577,
+   "depth": 75
+  },
+  {
+   "layout": [
+    4,
+    3,
+    0,
+    2
+   ],
+   "success_rate": 0.40176606319382574,
+   "depth": 64
+  },
+  {
+   "layout": [
+    0,
+    3,
+    1,
+    4
+   ],
+   "success_rate": 0.4004792137717937,
+   "depth": 71
+  },
+  {
+   "layout": [
+    2,
+    0,
+    3,
+    4
+   ],
+   "success_rate": 0.3992455947739715,
+   "depth": 70
+  },
+  {
+   "layout": [
+    4,
+    3,
+    2,
+    0
+   ],
+   "success_rate": 0.39877853525761997,
+   "depth": 64
+  },
+  {
+   "layout": [
+    0,
+    1,
+    4,
+    3
+   ],
+   "success_rate": 0.3967522061868766,
+   "depth": 64
+  },
+  {
+   "layout": [
+    1,
+    4,
+    3,
+    0
+   ],
+   "success_rate": 0.3929996133456554,
+   "depth": 72
+  },
+  {
+   "layout": [
+    4,
+    3,
+    0,
+    1
+   ],
+   "success_rate": 0.3928923891832769,
+   "depth": 64
+  },
+  {
+   "layout": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "success_rate": 0.3917655719358623,
+   "depth": 69
+  },
+  {
+   "layout": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "success_rate": 0.3904748424528275,
+   "depth": 75
+  },
+  {
+   "layout": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "success_rate": 0.39021671872027486,
+   "depth": 75
+  },
+  {
+   "layout": [
+    3,
+    1,
+    4,
+    0
+   ],
+   "success_rate": 0.38960980504425446,
+   "depth": 71
+  },
+  {
+   "layout": [
+    3,
+    4,
+    0,
+    2
+   ],
+   "success_rate": 0.38698755125976936,
+   "depth": 65
+  },
+  {
+   "layout": [
+    3,
+    1,
+    2,
+    4
+   ],
+   "success_rate": 0.385404192323043,
+   "depth": 76
+  },
+  {
+   "layout": [
+    3,
+    4,
+    2,
+    0
+   ],
+   "success_rate": 0.3841099161724207,
+   "depth": 65
+  },
+  {
+   "layout": [
+    4,
+    2,
+    3,
+    1
+   ],
+   "success_rate": 0.38409633945975546,
+   "depth": 75
+  },
+  {
+   "layout": [
+    4,
+    1,
+    2,
+    3
+   ],
+   "success_rate": 0.38409633945975524,
+   "depth": 72
+  },
+  {
+   "layout": [
+    1,
+    3,
+    0,
+    4
+   ],
+   "success_rate": 0.3811498477462311,
+   "depth": 71
+  },
+  {
+   "layout": [
+    3,
+    0,
+    1,
+    4
+   ],
+   "success_rate": 0.3806463992722142,
+   "depth": 73
+  },
+  {
+   "layout": [
+    1,
+    3,
+    4,
+    2
+   ],
+   "success_rate": 0.3793419771329639,
+   "depth": 76
+  },
+  {
+   "layout": [
+    3,
+    4,
+    0,
+    1
+   ],
+   "success_rate": 0.37844028534905144,
+   "depth": 65
+  },
+  {
+   "layout": [
+    1,
+    0,
+    4,
+    3
+   ],
+   "success_rate": 0.3771039631894584,
+   "depth": 65
+  },
+  {
+   "layout": [
+    2,
+    3,
+    4,
+    1
+   ],
+   "success_rate": 0.3767670081776556,
+   "depth": 72
+  },
+  {
+   "layout": [
+    2,
+    4,
+    1,
+    3
+   ],
+   "success_rate": 0.3767670081776555,
+   "depth": 75
+  },
+  {
+   "layout": [
+    1,
+    4,
+    2,
+    3
+   ],
+   "success_rate": 0.3699677884034284,
+   "depth": 72
+  },
+  {
+   "layout": [
+    3,
+    2,
+    4,
+    1
+   ],
+   "success_rate": 0.3644928560122573,
+   "depth": 72
+  },
+  {
+   "layout": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "success_rate": 0.3639078281916297,
+   "depth": 84
+  },
+  {
+   "layout": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "success_rate": 0.3623353782386214,
+   "depth": 84
+  },
+  {
+   "layout": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "success_rate": 0.35907156301275917,
+   "depth": 83
+  },
+  {
+   "layout": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "success_rate": 0.35901554280631587,
+   "depth": 84
+  },
+  {
+   "layout": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "success_rate": 0.358665134904458,
+   "depth": 83
+  },
+  {
+   "layout": [
+    1,
+    3,
+    4,
+    0
+   ],
+   "success_rate": 0.35851507812962063,
+   "depth": 76
+  },
+  {
+   "layout": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "success_rate": 0.3577006908265441,
+   "depth": 84
+  },
+  {
+   "layout": [
+    4,
+    1,
+    2,
+    0
+   ],
+   "success_rate": 0.35567771895820904,
+   "depth": 78
+  },
+  {
+   "layout": [
+    4,
+    0,
+    3,
+    2
+   ],
+   "success_rate": 0.3542585310799652,
+   "depth": 75
+  },
+  {
+   "layout": [
+    2,
+    1,
+    4,
+    0
+   ],
+   "success_rate": 0.3541029312111772,
+   "depth": 76
+  },
+  {
+   "layout": [
+    4,
+    2,
+    3,
+    0
+   ],
+   "success_rate": 0.35162426861929996,
+   "depth": 75
+  },
+  {
+   "layout": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "success_rate": 0.3513505561905216,
+   "depth": 82
+  },
+  {
+   "layout": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "success_rate": 0.3505160777021339,
+   "depth": 76
+  },
+  {
+   "layout": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "success_rate": 0.3498942997741975,
+   "depth": 84
+  },
+  {
+   "layout": [
+    0,
+    1,
+    4,
+    2
+   ],
+   "success_rate": 0.349573546292039,
+   "depth": 77
+  },
+  {
+   "layout": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "success_rate": 0.349497357955312,
+   "depth": 82
+  },
+  {
+   "layout": [
+    0,
+    4,
+    1,
+    3
+   ],
+   "success_rate": 0.349410155672954,
+   "depth": 74
+  },
+  {
+   "layout": [
+    0,
+    3,
+    4,
+    1
+   ],
+   "success_rate": 0.34941015567295397,
+   "depth": 71
+  },
+  {
+   "layout": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "success_rate": 0.3492198092912766,
+   "depth": 84
+  },
+  {
+   "layout": [
+    2,
+    0,
+    4,
+    3
+   ],
+   "success_rate": 0.34746137590498705,
+   "depth": 72
+  },
+  {
+   "layout": [
+    4,
+    0,
+    3,
+    1
+   ],
+   "success_rate": 0.34643414020117896,
+   "depth": 75
+  },
+  {
+   "layout": [
+    4,
+    1,
+    0,
+    3
+   ],
+   "success_rate": 0.34643414020117885,
+   "depth": 72
+  },
+  {
+   "layout": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "success_rate": 0.34433512223333146,
+   "depth": 84
+  },
+  {
+   "layout": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "success_rate": 0.3432823513456032,
+   "depth": 84
+  },
+  {
+   "layout": [
+    3,
+    1,
+    0,
+    4
+   ],
+   "success_rate": 0.34209080896296323,
+   "depth": 76
+  },
+  {
+   "layout": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "success_rate": 0.34173536512713043,
+   "depth": 82
+  },
+  {
+   "layout": [
+    0,
+    4,
+    3,
+    2
+   ],
+   "success_rate": 0.3412275301843502,
+   "depth": 75
+  },
+  {
+   "layout": [
+    0,
+    2,
+    4,
+    3
+   ],
+   "success_rate": 0.340951550721815,
+   "depth": 71
+  },
+  {
+   "layout": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "success_rate": 0.34006738368728096,
+   "depth": 82
+  },
+  {
+   "layout": [
+    2,
+    4,
+    3,
+    0
+   ],
+   "success_rate": 0.3386901661000757,
+   "depth": 75
+  },
+  {
+   "layout": [
+    3,
+    0,
+    4,
+    2
+   ],
+   "success_rate": 0.337322005176505,
+   "depth": 79
+  },
+  {
+   "layout": [
+    4,
+    1,
+    0,
+    2
+   ],
+   "success_rate": 0.33606865901533967,
+   "depth": 79
+  },
+  {
+   "layout": [
+    2,
+    1,
+    0,
+    4
+   ],
+   "success_rate": 0.33548279893466476,
+   "depth": 76
+  },
+  {
+   "layout": [
+    3,
+    2,
+    4,
+    0
+   ],
+   "success_rate": 0.33481368253235033,
+   "depth": 79
+  },
+  {
+   "layout": [
+    1,
+    4,
+    0,
+    3
+   ],
+   "success_rate": 0.3336909507077009,
+   "depth": 72
+  },
+  {
+   "layout": [
+    3,
+    0,
+    4,
+    1
+   ],
+   "success_rate": 0.3321064191407512,
+   "depth": 73
+  },
+  {
+   "layout": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "success_rate": 0.33060408863013996,
+   "depth": 85
+  },
+  {
+   "layout": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "success_rate": 0.3303855425112199,
+   "depth": 85
+  },
+  {
+   "layout": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "success_rate": 0.31867006744409343,
+   "depth": 82
+  },
+  {
+   "layout": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "success_rate": 0.31854402890882916,
+   "depth": 82
+  },
+  {
+   "layout": [
+    4,
+    2,
+    1,
+    0
+   ],
+   "success_rate": 0.3132033169084902,
+   "depth": 84
+  },
+  {
+   "layout": [
+    3,
+    0,
+    2,
+    4
+   ],
+   "success_rate": 0.3130158118772282,
+   "depth": 84
+  },
+  {
+   "layout": [
+    4,
+    0,
+    2,
+    3
+   ],
+   "success_rate": 0.31284351322980924,
+   "depth": 75
+  },
+  {
+   "layout": [
+    2,
+    4,
+    1,
+    0
+   ],
+   "success_rate": 0.31184996173775337,
+   "depth": 87
+  },
+  {
+   "layout": [
+    0,
+    4,
+    2,
+    1
+   ],
+   "success_rate": 0.3086911058487941,
+   "depth": 86
+  },
+  {
+   "layout": [
+    0,
+    2,
+    1,
+    4
+   ],
+   "success_rate": 0.3086580696919093,
+   "depth": 85
+  },
+  {
+   "layout": [
+    0,
+    3,
+    4,
+    2
+   ],
+   "success_rate": 0.30853136274648946,
+   "depth": 81
+  },
+  {
+   "layout": [
+    2,
+    3,
+    4,
+    0
+   ],
+   "success_rate": 0.30853136274648935,
+   "depth": 81
+  },
+  {
+   "layout": [
+    0,
+    2,
+    4,
+    1
+   ],
+   "success_rate": 0.3082668502684657,
+   "depth": 85
+  },
+  {
+   "layout": [
+    0,
+    4,
+    1,
+    2
+   ],
+   "success_rate": 0.3078610410335458,
+   "depth": 87
+  },
+  {
+   "layout": [
+    0,
+    3,
+    2,
+    4
+   ],
+   "success_rate": 0.3075226600393932,
+   "depth": 83
+  },
+  {
+   "layout": [
+    4,
+    0,
+    2,
+    1
+   ],
+   "success_rate": 0.30114234090876596,
+   "depth": 84
+  },
+  {
+   "layout": [
+    2,
+    0,
+    4,
+    1
+   ],
+   "success_rate": 0.299809012327024,
+   "depth": 86
+  },
+  {
+   "layout": [
+    4,
+    2,
+    0,
+    3
+   ],
+   "success_rate": 0.29855967411417106,
+   "depth": 75
+  },
+  {
+   "layout": [
+    4,
+    2,
+    0,
+    1
+   ],
+   "success_rate": 0.296357742419267,
+   "depth": 84
+  },
+  {
+   "layout": [
+    4,
+    2,
+    1,
+    3
+   ],
+   "success_rate": 0.29606655238512203,
+   "depth": 86
+  },
+  {
+   "layout": [
+    2,
+    4,
+    0,
+    1
+   ],
+   "success_rate": 0.2954516576680274,
+   "depth": 87
+  },
+  {
+   "layout": [
+    2,
+    3,
+    0,
+    4
+   ],
+   "success_rate": 0.29433332531331396,
+   "depth": 84
+  },
+  {
+   "layout": [
+    3,
+    2,
+    0,
+    4
+   ],
+   "success_rate": 0.2939779287545156,
+   "depth": 84
+  },
+  {
+   "layout": [
+    2,
+    4,
+    3,
+    1
+   ],
+   "success_rate": 0.2913073720777217,
+   "depth": 85
+  },
+  {
+   "layout": [
+    4,
+    0,
+    1,
+    2
+   ],
+   "success_rate": 0.2845399002737091,
+   "depth": 85
+  },
+  {
+   "layout": [
+    2,
+    0,
+    1,
+    4
+   ],
+   "success_rate": 0.28404386898826306,
+   "depth": 86
+  },
+  {
+   "layout": [
+    1,
+    2,
+    4,
+    0
+   ],
+   "success_rate": 0.27374155127309874,
+   "depth": 80
+  },
+  {
+   "layout": [
+    1,
+    2,
+    0,
+    4
+   ],
+   "success_rate": 0.2711314063240751,
+   "depth": 82
+  },
+  {
+   "layout": [
+    1,
+    4,
+    2,
+    0
+   ],
+   "success_rate": 0.27110551888694256,
+   "depth": 87
+  },
+  {
+   "layout": [
+    1,
+    4,
+    0,
+    2
+   ],
+   "success_rate": 0.2692459157748498,
+   "depth": 87
+  },
+  {
+   "layout": [
+    0,
+    4,
+    2,
+    3
+   ],
+   "success_rate": 0.26827508554974927,
+   "depth": 86
+  },
+  {
+   "layout": [
+    0,
+    4,
+    3,
+    1
+   ],
+   "success_rate": 0.2635058807697742,
+   "depth": 85
+  },
+  {
+   "layout": [
+    2,
+    4,
+    0,
+    3
+   ],
+   "success_rate": 0.25676903945373203,
+   "depth": 87
+  },
+  {
+   "layout": [
+    4,
+    0,
+    1,
+    3
+   ],
+   "success_rate": 0.2526735530531614,
+   "depth": 86
+  },
+  {
+   "layout": [
+    1,
+    0,
+    4,
+    2
+   ],
+   "success_rate": 0.24981394568882906,
+   "depth": 80
+  },
+  {
+   "layout": [
+    1,
+    0,
+    2,
+    4
+   ],
+   "success_rate": 0.2491408925617848,
+   "depth": 82
+  }
+ ]
+}

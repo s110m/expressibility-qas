@@ -18,8 +18,8 @@ The experiments were run on two branches, kept here as they ran.
 
 | Branch | Paper sections | Contents |
 |---|---|---|
-| `es_expressibility_score` | VI-A to VI-F, VI-N | SuperCircuit training, architecture search scored by noisy loss or by expressibility (evolutionary and random search), retraining from scratch, the size-controlled proxy comparison, and the 120-layout sweeps with selection by estimated success rate |
-| `es_expressibility_mapping` | VI-G to VI-M, VII-E | Joint NSGA-II search over architecture and layout, the success-rate ablations and drift study, the three-objective search, the genome ablation, the compiler baselines, the Hamiltonian (TFIM) task, and width and device scaling |
+| `es_expressibility_score` | VI-A to VI-F, VI-M, VI-O | SuperCircuit training, architecture search scored by noisy loss or by expressibility (evolutionary and random search), retraining from scratch, the size-controlled proxy comparison, the 120-layout sweeps with selection by estimated success rate, and the size-matched random circuits and combined circuit/mapping evaluation (`size_baseline/`) |
+| `es_expressibility_mapping` | VI-G to VI-L, VI-N, VII-E | Joint NSGA-II search over architecture and layout, the success-rate ablations and drift study, the three-objective search, the genome ablation, the compiler baselines, the Hamiltonian (TFIM) task, and width and device scaling |
 
 ## Layout
 
@@ -32,6 +32,8 @@ The experiments were run on two branches, kept here as they ran.
   checkpoints, TensorBoard scalars and evaluation results.
 - `es_runs/` — search runs, each with its `checkpoints/best_solution.pt`
   (selected architecture and layout).
+- `size_baseline/` (branch `es_expressibility_score`) — the size-matched random
+  circuits and the circuit-choice x mapping-choice evaluation; see below.
 - Branch `es_expressibility_mapping` also has `genome_ablation/`,
   `success_rate_ablation/`, `scaling_enumeration/` and `vqe_runs/`, the outputs
   of the corresponding experiments.
@@ -82,3 +84,27 @@ directories are derived from the config path and seed, so rerunning a config
 overwrites its directory: rename an existing run first. Layouts are selected by
 estimated success rate with `examples/select_layout_by_success_rate.py`; the
 joint search is `examples/run_nsga2.py` (branch `es_expressibility_mapping`).
+
+## Size-matched random circuits and combined evaluation
+
+On branch `es_expressibility_score`. To print the two result tables from the
+stored evaluation results (Python standard library only):
+
+```bash
+python size_baseline/summarize_step1.py      # expressibility vs. random circuits of the same size
+python size_baseline/summarize_combined.py   # circuit choice x mapping choice
+```
+
+To rerun the experiments (set `PYTHON` to choose the interpreter). Each script
+skips results that already exist, so move the stored ones away first:
+
+```bash
+bash size_baseline/train_queue.sh   # train the nine random circuits of archs.json
+bash size_baseline/eval_queue.sh    # evaluate at the Qiskit default mapping
+bash size_baseline/map_queue.sh     # choose mappings by enumeration and by noise-aware
+                                    # Qiskit level 3, then evaluate at each
+```
+
+The random circuits were drawn once by `draw_archs.py`, before any was trained.
+Results carry the suffixes `r2_default`, `r2_enum` and `r2_l3`; where both
+methods chose the same mapping, only `r2_enum` is stored.

@@ -1,0 +1,1692 @@
+{
+ "sizerand_p057_d1|quito": {
+  "layout": [
+   2,
+   1,
+   0,
+   4
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   3,
+   2,
+   4,
+   1,
+   4,
+   2,
+   1,
+   2,
+   1,
+   4,
+   4,
+   3,
+   3,
+   1,
+   2,
+   2,
+   4
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p057_d1",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p057_d2|quito": {
+  "layout": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   4,
+   2,
+   4,
+   2,
+   1,
+   2,
+   3,
+   1,
+   1,
+   4,
+   4,
+   2,
+   3,
+   4,
+   1,
+   3,
+   4
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p057_d2",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p057_d3|quito": {
+  "layout": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   1,
+   4,
+   4,
+   3,
+   4,
+   3,
+   3,
+   1,
+   2,
+   2,
+   2,
+   4,
+   3,
+   3,
+   4,
+   4,
+   3
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p057_d3",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "sizerand_p084_d1|quito": {
+  "layout": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   1,
+   4,
+   2,
+   1,
+   3,
+   4,
+   4,
+   2,
+   3,
+   4,
+   2,
+   2,
+   3,
+   4,
+   4,
+   3,
+   5
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p084_d1",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p084_d2|quito": {
+  "layout": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   2,
+   3,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   2,
+   4,
+   1,
+   2,
+   1,
+   3,
+   3,
+   4,
+   6
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p084_d2",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "sizerand_p084_d3|quito": {
+  "layout": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   3,
+   2,
+   1,
+   1,
+   1,
+   3,
+   3,
+   3,
+   2,
+   3,
+   4,
+   2,
+   3,
+   1,
+   1,
+   4,
+   6
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p084_d3",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "sizerand_p099_d1|quito": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   4,
+   1,
+   1,
+   2,
+   4,
+   4,
+   4,
+   1,
+   3,
+   2,
+   3,
+   4,
+   3,
+   2,
+   3,
+   2,
+   6
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p099_d1",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "sizerand_p099_d2|quito": {
+  "layout": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   1,
+   1,
+   2,
+   1,
+   4,
+   1,
+   3,
+   4,
+   2,
+   1,
+   2,
+   1,
+   1,
+   4,
+   2,
+   3,
+   8
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p099_d2",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p099_d3|quito": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   2,
+   4,
+   1,
+   3,
+   2,
+   4,
+   2,
+   2,
+   3,
+   1,
+   1,
+   1,
+   1,
+   1,
+   3,
+   2,
+   8
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p099_d3",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "express_200|quito": {
+  "layout": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   4,
+   4,
+   1,
+   4,
+   4,
+   2,
+   1,
+   3,
+   3,
+   1,
+   2,
+   4,
+   4,
+   3,
+   4,
+   3,
+   3
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search200",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "express_201|quito": {
+  "layout": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   4,
+   2,
+   3,
+   2,
+   3,
+   4,
+   1,
+   4,
+   2,
+   3,
+   1,
+   1,
+   3,
+   3,
+   4,
+   3,
+   5
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search201",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "express_202|quito": {
+  "layout": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   4,
+   3,
+   3,
+   1,
+   2,
+   3,
+   1,
+   2,
+   3,
+   1,
+   1,
+   4,
+   2,
+   1,
+   1,
+   1,
+   8
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search202",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "super_100|quito": {
+  "layout": [
+   1,
+   0,
+   4,
+   3
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   4,
+   1,
+   4,
+   2,
+   1,
+   2,
+   2,
+   3,
+   2,
+   2,
+   1,
+   1,
+   3,
+   2,
+   1,
+   3,
+   1
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.quito.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search100",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_SOLUTION_FOUND"
+ },
+ "super_101|quito": {
+  "layout": [
+   1,
+   0,
+   4,
+   3
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   4,
+   1,
+   2,
+   1,
+   2,
+   4,
+   3,
+   2,
+   4,
+   4,
+   2,
+   4,
+   4,
+   2,
+   1,
+   2,
+   1
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.quito.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search101",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_SOLUTION_FOUND"
+ },
+ "super_102|quito": {
+  "layout": [
+   1,
+   0,
+   4,
+   3
+  ],
+  "backend": "FakeQuitoV2",
+  "arch": [
+   4,
+   1,
+   2,
+   2,
+   3,
+   4,
+   3,
+   2,
+   1,
+   3,
+   4,
+   3,
+   4,
+   3,
+   2,
+   3,
+   1
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.quito.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search102",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_SOLUTION_FOUND"
+ },
+ "sizerand_p057_d1|belem": {
+  "layout": [
+   3,
+   1,
+   2,
+   4
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   3,
+   2,
+   4,
+   1,
+   4,
+   2,
+   1,
+   2,
+   1,
+   4,
+   4,
+   3,
+   3,
+   1,
+   2,
+   2,
+   4
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p057_d1",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p057_d2|belem": {
+  "layout": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   4,
+   2,
+   4,
+   2,
+   1,
+   2,
+   3,
+   1,
+   1,
+   4,
+   4,
+   2,
+   3,
+   4,
+   1,
+   3,
+   4
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p057_d2",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p057_d3|belem": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   1,
+   4,
+   4,
+   3,
+   4,
+   3,
+   3,
+   1,
+   2,
+   2,
+   2,
+   4,
+   3,
+   3,
+   4,
+   4,
+   3
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p057_d3",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "sizerand_p084_d1|belem": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   1,
+   4,
+   2,
+   1,
+   3,
+   4,
+   4,
+   2,
+   3,
+   4,
+   2,
+   2,
+   3,
+   4,
+   4,
+   3,
+   5
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p084_d1",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p084_d2|belem": {
+  "layout": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   2,
+   3,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   2,
+   4,
+   1,
+   2,
+   1,
+   3,
+   3,
+   4,
+   6
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p084_d2",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p084_d3|belem": {
+  "layout": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   3,
+   2,
+   1,
+   1,
+   1,
+   3,
+   3,
+   3,
+   2,
+   3,
+   4,
+   2,
+   3,
+   1,
+   1,
+   4,
+   6
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p084_d3",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "sizerand_p099_d1|belem": {
+  "layout": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   4,
+   1,
+   1,
+   2,
+   4,
+   4,
+   4,
+   1,
+   3,
+   2,
+   3,
+   4,
+   3,
+   2,
+   3,
+   2,
+   6
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p099_d1",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "sizerand_p099_d2|belem": {
+  "layout": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   1,
+   1,
+   2,
+   1,
+   4,
+   1,
+   3,
+   4,
+   2,
+   1,
+   2,
+   1,
+   1,
+   4,
+   2,
+   3,
+   8
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p099_d2",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p099_d3|belem": {
+  "layout": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   2,
+   4,
+   1,
+   3,
+   2,
+   4,
+   2,
+   2,
+   3,
+   1,
+   1,
+   1,
+   1,
+   1,
+   3,
+   2,
+   8
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p099_d3",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "express_200|belem": {
+  "layout": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   4,
+   4,
+   1,
+   4,
+   4,
+   2,
+   1,
+   3,
+   3,
+   1,
+   2,
+   4,
+   4,
+   3,
+   4,
+   3,
+   3
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search200",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "express_201|belem": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   4,
+   2,
+   3,
+   2,
+   3,
+   4,
+   1,
+   4,
+   2,
+   3,
+   1,
+   1,
+   3,
+   3,
+   4,
+   3,
+   5
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search201",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "express_202|belem": {
+  "layout": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   4,
+   3,
+   3,
+   1,
+   2,
+   3,
+   1,
+   2,
+   3,
+   1,
+   1,
+   4,
+   2,
+   1,
+   1,
+   1,
+   8
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search202",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "super_100|belem": {
+  "layout": [
+   4,
+   3,
+   1,
+   2
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   4,
+   3,
+   2,
+   1,
+   1,
+   3,
+   1,
+   2,
+   2,
+   1,
+   1,
+   4,
+   3,
+   1,
+   4,
+   2,
+   3
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.belem.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search100",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "super_101|belem": {
+  "layout": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   4,
+   3,
+   3,
+   3,
+   1,
+   3,
+   1,
+   4,
+   1,
+   2,
+   2,
+   1,
+   4,
+   1,
+   3,
+   3,
+   2
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.belem.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search101",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "super_102|belem": {
+  "layout": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "backend": "FakeBelemV2",
+  "arch": [
+   4,
+   3,
+   3,
+   3,
+   3,
+   1,
+   3,
+   2,
+   2,
+   4,
+   3,
+   4,
+   4,
+   4,
+   2,
+   1,
+   2
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.belem.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search102",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p057_d1|athens": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   3,
+   2,
+   4,
+   1,
+   4,
+   2,
+   1,
+   2,
+   1,
+   4,
+   4,
+   3,
+   3,
+   1,
+   2,
+   2,
+   4
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p057_d1",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p057_d2|athens": {
+  "layout": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   4,
+   2,
+   4,
+   2,
+   1,
+   2,
+   3,
+   1,
+   1,
+   4,
+   4,
+   2,
+   3,
+   4,
+   1,
+   3,
+   4
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p057_d2",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "sizerand_p057_d3|athens": {
+  "layout": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   1,
+   4,
+   4,
+   3,
+   4,
+   3,
+   3,
+   1,
+   2,
+   2,
+   2,
+   4,
+   3,
+   3,
+   4,
+   4,
+   3
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p057_d3",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p084_d1|athens": {
+  "layout": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   1,
+   4,
+   2,
+   1,
+   3,
+   4,
+   4,
+   2,
+   3,
+   4,
+   2,
+   2,
+   3,
+   4,
+   4,
+   3,
+   5
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p084_d1",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "sizerand_p084_d2|athens": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   2,
+   3,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   2,
+   4,
+   1,
+   2,
+   1,
+   3,
+   3,
+   4,
+   6
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p084_d2",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p084_d3|athens": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   3,
+   2,
+   1,
+   1,
+   1,
+   3,
+   3,
+   3,
+   2,
+   3,
+   4,
+   2,
+   3,
+   1,
+   1,
+   4,
+   6
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p084_d3",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "sizerand_p099_d1|athens": {
+  "layout": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   4,
+   1,
+   1,
+   2,
+   4,
+   4,
+   4,
+   1,
+   3,
+   2,
+   3,
+   4,
+   3,
+   2,
+   3,
+   2,
+   6
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p099_d1",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p099_d2|athens": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   1,
+   1,
+   2,
+   1,
+   4,
+   1,
+   3,
+   4,
+   2,
+   1,
+   2,
+   1,
+   1,
+   4,
+   2,
+   3,
+   8
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p099_d2",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "sizerand_p099_d3|athens": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   2,
+   4,
+   1,
+   3,
+   2,
+   4,
+   2,
+   2,
+   3,
+   1,
+   1,
+   1,
+   1,
+   1,
+   3,
+   2,
+   8
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_sizerand_p099_d3",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "express_200|athens": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   4,
+   4,
+   1,
+   4,
+   4,
+   2,
+   1,
+   3,
+   3,
+   1,
+   2,
+   4,
+   4,
+   3,
+   4,
+   3,
+   3
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search200",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "express_201|athens": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   4,
+   2,
+   3,
+   2,
+   3,
+   4,
+   1,
+   4,
+   2,
+   3,
+   1,
+   1,
+   3,
+   3,
+   4,
+   3,
+   5
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search201",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "express_202|athens": {
+  "layout": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   4,
+   3,
+   3,
+   1,
+   2,
+   3,
+   1,
+   2,
+   3,
+   1,
+   1,
+   4,
+   2,
+   1,
+   1,
+   1,
+   8
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search202",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "SabreLayout",
+   "VF2PostLayout",
+   "ApplyLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.NO_SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.NO_BETTER_SOLUTION_FOUND"
+ },
+ "super_100|athens": {
+  "layout": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   4,
+   3,
+   2,
+   1,
+   1,
+   3,
+   1,
+   2,
+   3,
+   2,
+   1,
+   3,
+   4,
+   3,
+   1,
+   4,
+   3
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search100",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "super_101|athens": {
+  "layout": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   4,
+   3,
+   3,
+   3,
+   1,
+   4,
+   4,
+   4,
+   2,
+   3,
+   4,
+   2,
+   1,
+   1,
+   4,
+   2,
+   2
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search101",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ },
+ "super_102|athens": {
+  "layout": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "backend": "FakeAthensV2",
+  "arch": [
+   4,
+   3,
+   2,
+   3,
+   4,
+   1,
+   4,
+   1,
+   3,
+   4,
+   4,
+   1,
+   3,
+   4,
+   3,
+   1,
+   1
+  ],
+  "run_dir": "runs/mnist.four0123.train.searched.scratch.athens.noise.opt2.setting0.u3cu3_s0.ldiff_blkexpand.blk8s1.1.1_diff7_chu3_sta40_seed42_from-search102",
+  "layout_passes": [
+   "SetLayout",
+   "VF2Layout",
+   "ApplyLayout",
+   "VF2PostLayout"
+  ],
+  "VF2Layout_stop_reason": "VF2LayoutStopReason.SOLUTION_FOUND",
+  "VF2PostLayout_stop_reason": "VF2PostLayoutStopReason.SOLUTION_FOUND"
+ }
+}
